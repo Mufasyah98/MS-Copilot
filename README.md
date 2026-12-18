@@ -1,6 +1,1 @@
-https://teams.microsoft.com/meet/42330026688159?p=IGabU8D2NN6WGv2D6k
-
-
-# Scenario Library
-
-https://adoption.microsoft.com/en-us/scenario-library/
+## [Click here for training material](https://ulearntech.sharepoint.com/:f:/s/CourseInformation/IgBx6JmKktfdRbKowykPmpOdASm-1tn5uGFlMQVdf0EG0I4?e=LjHG8N)
